@@ -1,0 +1,72 @@
+import GlossyRibbonShader from '@/components/website/GlossyRibbonShader';
+
+export const metadata = {
+  title: 'Glossy Ribbon Shader',
+  description: '3D twisted ribbons with glossy magenta and purple gradients',
+};
+
+## Preview
+
+<div className="relative w-full h-96 rounded-lg overflow-hidden border border-gray-200 dark:border-gray-800 mb-8">
+  <GlossyRibbonShader />
+</div>
+
+## Installation
+
+**Option 1: Using CLI (Recommended)**
+
+Install this shader directly using the CLI:
+
+```bash
+npx shaderz add
+```
+
+Select "Glossy Ribbon" from the list. The component will be added to `/components/shaderz/GlossyRibbonShader.tsx`.
+
+**Option 2: Manual Installation**
+
+Copy the component code from the Usage section below.
+
+## Required Dependencies
+
+```bash
+npm install three @types/three framer-motion
+```
+
+## Usage
+
+**Basic Usage:**
+
+<ComponentCodePreview name="glossy-ribbon-shader" isTab={false} />
+
+**Hero Section Background Example:**
+
+```tsx app/page.tsx
+import GlossyRibbonShader from '@/components/shaderz/GlossyRibbonShader';
+
+export default function Home() {
+  return (
+    <section className="relative min-h-screen">
+      {/* Shader background */}
+      <div className="absolute inset-0 -z-10">
+        <GlossyRibbonShader />
+      </div>
+      
+      {/* Your hero content */}
+      <div className="relative z-10 flex items-center justify-center min-h-screen">
+        <h1 className="text-6xl font-bold text-white">
+          Welcome to Your Site
+        </h1>
+      </div>
+    </section>
+  );
+}
+```
+
+## Features
+
+- **Twisted Ribbons**: Multiple flowing ribbon layers
+- **Glossy Finish**: Specular highlights for shiny appearance
+- **Rich Colors**: Magenta to purple to blue gradients
+- **Edge Lighting**: Subtle edge glow effects
+- **Performance Optimized**: Efficient WebGL implementation
